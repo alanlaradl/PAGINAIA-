@@ -1,0 +1,274 @@
+/* ==================== ESTILOS GENERALES ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            scroll-behavior: smooth;
+            width: 1920px;
+            height: 5400px; /* Página más larga */
+            overflow-x: hidden;
+            font-family: 'Poppins', sans-serif;
+            color: #f0f0f0;
+            background: linear-gradient(180deg, #1e1e2f 0%, #009ffd 100%);
+        }
+
+        header {
+            width: 100%;
+            height: 100px;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 150px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            position: fixed;
+            top: 0;
+        }
+
+        header h1 {
+            font-weight: 600;
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #f0f0f0;
+            margin-left: 50px;
+            font-weight: 400;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        /* ==================== SECCIÓN HERO ==================== */
+        .inicio {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 980px;
+            padding: 0 150px;
+            background: radial-gradient(circle at top left, #2a2a72, #009ffd);
+        }
+
+        .inicio-text {
+            max-width: 700px;
+        }
+
+        .inicio-text h2 {
+            font-size: 64px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        .inicio-text p {
+            font-size: 20px;
+            color: #e0e0e0;
+            margin-bottom: 40px;
+        }
+
+        .inicio-text button {
+            background: #ffd700;
+            color: #000;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .inicio-text button:hover {
+            background: #ffc300;
+        }
+
+        .inicio-image {
+            width: 700px;
+            height: 700px;
+            background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80') no-repeat center;
+            background-size: cover;
+            border-radius: 10%;
+            box-shadow: 0 0 40px rgba(0,0,0,0.3);
+        }
+
+        /* ==================== SECCIÓN SOBRE MÍ ==================== */
+        .gba {
+            height: 900px;
+            padding: 100px 200px;
+            background: #1e1e2f;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .gba img {
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            object-fit: cover;
+            box-shadow: 0 0 30px rgba(0,0,0,0.4);
+        }
+
+        .gba-text {
+            max-width: 800px;
+        }
+
+        .gba-text h2 {
+            font-size: 48px;
+            margin-bottom: 30px;
+            color: #ffd700;
+        }
+
+        .gba-text p {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #ddd;
+        }
+
+        /* ==================== SECCIÓN SERVICIOS ==================== */
+        .n64 {
+            height: 900px;
+            background: linear-gradient(135deg, #2a2a72, #009ffd);
+            padding: 100px 200px;
+            text-align: center;
+        }
+
+        .n64 h2 {
+            font-size: 48px;
+            color: #ffd700;
+            margin-bottom: 80px;
+        }
+
+        .cosa-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .cosa {
+            background: rgba(255, 255, 255, 0.08);
+            width: 500px;
+            height: 400px;
+            border-radius: 20px;
+            padding: 40px;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .cosa:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .cosa h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .cosa p {
+            font-size: 18px;
+            color: #ddd;
+            line-height: 1.5;
+        }
+
+        /* ==================== SECCIÓN PORTAFOLIO ==================== */
+        .portfolio {
+            height: 900px;
+            padding: 100px 200px;
+            background: #1e1e2f;
+            text-align: center;
+        }
+
+        .portfolio h2 {
+            font-size: 48px;
+            color: #ffd700;
+            margin-bottom: 60px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .gallery img {
+            width: 500px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ==================== SECCIÓN CONTACTO ==================== */
+        .contact {
+            height: 800px;
+            background: linear-gradient(135deg, #009ffd, #2a2a72);
+            padding: 100px 400px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 48px;
+            color: #ffd700;
+            margin-bottom: 50px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        input, textarea {
+            width: 800px;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        textarea {
+            height: 200px;
+            resize: none;
+        }
+
+        button[type="submit"] {
+            background: #ffd700;
+            color: #000;
+            border: none;
+            padding: 15px 50px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        button[type="submit"]:hover {
+            background: #ffc300;
+        }
+
+        /* ==================== PIE DE PÁGINA ==================== */
+        footer {
+            height: 100px;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #ccc;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
